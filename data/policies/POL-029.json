@@ -1,0 +1,15 @@
+{
+  "id": "POL-029",
+  "title": "Business Account and B2B Policy",
+  "category": "marketplace",
+  "version": "2.1",
+  "effective_date": "2024-01-01",
+  "last_updated": "2024-09-01",
+  "sections": [
+    {
+      "id": "POL-029-S1",
+      "header": "Business Account Terms and Benefits",
+      "content": "Business accounts are available to registered businesses, organizations, and institutions that purchase products for business, professional, or organizational use. Business accounts are subject to verification through our business validation process, which requires a valid business registration number, tax identification number, and a verifiable business address. The validation process typically takes two to three business days.\n\nBusiness accounts receive the following enhanced benefits compared to standard consumer accounts: business pricing on select categories with volume-based discounts; access to bulk ordering tools and quantity discounts; net-30 payment terms for approved accounts (subject to credit review); dedicated account manager for accounts with annual spend above $10,000; bulk invoice generation for accounting and expense management; consolidated billing for multi-location organizations; and access to corporate pricing programs in partnership with leading brands.\n\nReturn policies for business accounts reflect the commercial nature of business purchases. Business accounts enjoy the same standard return window as consumer accounts for most product categories. For high-volume or bulk orders, a separate bulk return authorization process applies. Bulk returns must be coordinated with the dedicated account manager or the B2B support team and are processed through a customized logistics program to manage volume efficiently.\n\nBusiness accounts that maintain consistent purchase volumes may be eligible for customized service level agreements (SLAs) governing response times, dedicated support lines, and guaranteed fulfillment timelines. Custom SLAs are negotiated on an account-by-account basis. Customers interested in a custom SLA should contact our business development team.\n\nAll business accounts are subject to our platform's standard Terms of Service in addition to the Business Account Addendum, which governs the specific commercial terms, payment terms, credit limits, and dispute resolution procedures for B2B transactions. The Business Account Addendum takes precedence over the standard Terms of Service for B2B-specific matters."
+    }
+  ]
+}

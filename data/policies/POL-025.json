@@ -1,0 +1,20 @@
+{
+  "id": "POL-025",
+  "title": "Holiday and Peak Season Policy",
+  "category": "returns_refunds",
+  "version": "3.0",
+  "effective_date": "2024-11-01",
+  "last_updated": "2024-10-01",
+  "sections": [
+    {
+      "id": "POL-025-S1",
+      "header": "Extended Holiday Return Window",
+      "content": "During the holiday season, we extend our standard return window to accommodate gift purchases. Items purchased between November 1st and December 31st of any given year may be returned until January 31st of the following year, regardless of the standard thirty-day window. This means a gift purchased on December 20th can be returned until January 31st rather than the typical January 19th deadline.\n\nThe extended holiday return window applies to all standard eligible items and does not require the purchaser to be the returner. Gift recipients who have a gift receipt or who can verify the purchase through the order details may initiate a return for store credit. Store credit issued for holiday gift returns is applied to the recipient's account if they create an account, or issued as a gift card if the recipient does not have an account.\n\nItems excluded from the standard return policy (final sale, digital products, perishables, customized items) are not affected by the extended holiday window and remain subject to their standard restrictions. Additionally, some sellers on our marketplace may not participate in the extended holiday return program; marketplace items are clearly marked with their applicable return window at checkout.\n\nProcessing times during the holiday season, particularly between December 26th and January 10th, may be extended due to high return volumes. We process returns in the order they are received, and while our goal is to process all returns within the standard three-to-five-day inspection window, customers should allow up to seven to ten business days for return processing during peak post-holiday periods. Customers will be notified by email once processing is complete.\n\nCorporate and bulk gift orders placed for holiday gifting programs may be subject to special return arrangements. Businesses planning large holiday gift orders should contact our corporate sales team to discuss customized return and exchange terms."
+    },
+    {
+      "id": "POL-025-S2",
+      "header": "Peak Season Shipping Expectations",
+      "content": "During major holiday periods and peak shopping seasons, shipping carrier networks experience significantly elevated volumes that may result in delivery delays beyond our standard estimates. We communicate clearly with customers about expected shipping windows during these periods. Holiday shipping deadlines are published on our website each year to help customers determine the last order date for guaranteed delivery before specific holidays.\n\nOrder processing times may also be extended during peak periods. While we strive to maintain our standard one-to-two day processing window, high order volumes may result in two-to-three day processing. Expedited shipping does not include accelerated processing; only the shipping transit time is expedited. If same-day or next-day delivery is time-critical, customers should confirm processing status with customer support before relying solely on the selected shipping option.\n\nWe increase our fulfillment center capacity and carrier partnerships during peak seasons to manage volume. However, external factors including weather events, labor shortages, and volume surges at carrier hubs are beyond our control. In such cases, we commit to transparent communication through our website, email notifications, and social media channels.\n\nCustomers who experience delivery delays during peak seasons are encouraged to allow an additional five (5) business days beyond the estimated delivery date before filing a delayed delivery claim. We will proactively reach out to customers whose orders are delayed beyond this extended threshold with status updates and resolution options."
+    }
+  ]
+}

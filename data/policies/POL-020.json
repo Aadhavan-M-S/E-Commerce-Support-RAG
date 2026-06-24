@@ -1,0 +1,15 @@
+{
+  "id": "POL-020",
+  "title": "First-Party Products and Exclusive Benefits Policy",
+  "category": "marketplace",
+  "version": "2.0",
+  "effective_date": "2024-03-01",
+  "last_updated": "2024-09-01",
+  "sections": [
+    {
+      "id": "POL-020-S1",
+      "header": "Proprietary Products and Enhanced Protections",
+      "content": "Products sold and fulfilled by our platform directly, including our own private-label and exclusive brand products, come with enhanced protections beyond those available for marketplace seller products. These enhanced protections exist because we have direct control over sourcing, production quality, and inventory management for our own products.\n\nFirst-party products carry a minimum thirty (30) day standard return window, with no restocking fees for any reason. For product categories where we apply a shorter return window (such as electronics), the enhanced first-party terms still apply the maximum return window for that category. First-party apparel carries a forty-five (45) day return window instead of the standard thirty days.\n\nFor products under our proprietary brands, we provide a one-year quality guarantee that covers manufacturing defects discovered during normal use. This extends well beyond the standard return window and allows customers to seek remedy for quality issues that only manifest after extended use. Claims under the one-year quality guarantee result in a free replacement or store credit equivalent to the original purchase price.\n\nFirst-party products qualify for all platform-level promotions, loyalty point earning at the standard or enhanced rate (depending on promotion), and are eligible for free shipping at lower thresholds than marketplace items. Product bundles composed entirely of first-party items receive an additional five percent (5%) bundle discount automatically applied at checkout.\n\nCustomer feedback on first-party products is actively used in our product development cycle. Customers who submit detailed product feedback through the verified purchase review system are eligible for a small loyalty point bonus as an acknowledgment of their contribution to product improvement."
+    }
+  ]
+}

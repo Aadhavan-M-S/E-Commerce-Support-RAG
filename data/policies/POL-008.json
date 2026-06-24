@@ -1,0 +1,15 @@
+{
+  "id": "POL-008",
+  "title": "Order Cancellation Policy - Post-Shipment",
+  "category": "cancellations",
+  "version": "2.3",
+  "effective_date": "2024-02-01",
+  "last_updated": "2024-08-15",
+  "sections": [
+    {
+      "id": "POL-008-S1",
+      "header": "Post-Shipment Cancellation and Return-to-Sender",
+      "content": "Once an order has been shipped and a tracking number has been issued, it is no longer possible to cancel the order in the traditional sense. Instead, customers who no longer wish to receive the shipment have two options: they may refuse delivery at the time it is presented to them, or they may contact our support team to request a carrier intercept or return-to-sender instruction.\n\nRefusing delivery is the simplest post-shipment cancellation method. When the carrier attempts delivery, the customer may simply decline to accept the package and inform the delivery agent that the package is being refused. The carrier will then return the package to the shipper. However, this method is only available for deliveries that require a live handoff; packages left at the door without signature cannot be refused in advance unless a delivery hold is placed through the carrier.\n\nCarrier intercept requests are initiated by us on behalf of the customer. We contact the carrier and request that the in-transit package be redirected back to our fulfillment center. Intercept services are subject to carrier availability and are not guaranteed. Carriers typically charge an intercept fee, which we absorb if the original order was due to our error or if the customer is a premium account holder. For standard accounts with change-of-mind cancellations, a carrier intercept fee of $8.00 to $18.00 may be deducted from the refund depending on the carrier and package size.\n\nOnce a refused or intercepted package is received back at our facility, it undergoes the same inspection process as a standard return. If the item is received in its original condition with packaging intact, a full refund (minus any applicable intercept fees) will be issued within five (5) business days. If the item has been damaged during the return transit due to inadequate packaging, the situation will be assessed for carrier damage claims.\n\nCustomers who miss multiple delivery attempts and allow a package to be returned to us without proactively requesting cancellation will have their order treated as an abandoned return. Abandoned returns are refunded at the standard refund rate minus return shipping costs incurred by us to receive the package back."
+    }
+  ]
+}

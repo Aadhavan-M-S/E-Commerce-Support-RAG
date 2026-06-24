@@ -1,0 +1,15 @@
+{
+  "id": "POL-017",
+  "title": "Price Match Guarantee Policy",
+  "category": "promotions",
+  "version": "2.1",
+  "effective_date": "2024-02-01",
+  "last_updated": "2024-08-01",
+  "sections": [
+    {
+      "id": "POL-017-S1",
+      "header": "Price Match Eligibility and Process",
+      "content": "We offer a Price Match Guarantee that allows customers to receive the lowest available price on identical items sold by a qualifying competitor. To be eligible for a price match, all of the following conditions must be met: (1) the identical item (same brand, model, color, size, and configuration) must be in stock at the competitor at the time of the price match request; (2) the competitor must be a qualifying retailer, as defined below; (3) the price must be a currently advertised price, not a price requiring membership, club, or loyalty enrollment with the competitor; (4) the price match request must be submitted before or within twenty-four (24) hours after placing the order.\n\nQualifying competitors include major national brick-and-mortar retailers and established online retailers with a verifiable market presence. We do not match prices from: auction sites (eBay, online auctions); wholesale clubs requiring paid membership; liquidation or overstock sites; marketplace listings on third-party platforms (such as competitor-hosted marketplace sellers); daily deal sites; refurbished or used goods listings; or prices that cannot be independently verified through the competitor's official website or store.\n\nTo submit a price match request, customers should contact our support team via live chat, phone, or email and provide: (a) their order number; (b) the name and URL of the competing retailer; (c) the exact competitor product URL; (d) the competitor's listed price; (e) a screenshot confirming the price and in-stock status at the time of the request. Our team will verify the price match within one (1) business day. If approved, the price difference will be refunded as store credit or as an adjustment to the pending order total.\n\nPre-purchase price match requests (made before placing the order) allow the customer to receive the lower price applied directly to the order. Post-purchase requests (made within twenty-four hours of ordering) result in the difference being issued as store credit. Price matches are not available after twenty-four hours of placing the order.\n\nOur Price Match Guarantee does not cover bundle deals, promotional packages, limited-quantity offers, mispriced items resulting from a competitor's pricing error, or prices that are exclusive to a competitor's own-brand loyalty program members. If a competitor's listed price appears abnormally low due to a pricing error, we reserve the right to decline the price match after review."
+    }
+  ]
+}

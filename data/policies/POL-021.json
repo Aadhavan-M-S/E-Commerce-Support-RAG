@@ -1,0 +1,20 @@
+{
+  "id": "POL-021",
+  "title": "Regional Policy - United States",
+  "category": "regional",
+  "version": "3.1",
+  "effective_date": "2024-01-01",
+  "last_updated": "2024-11-01",
+  "sections": [
+    {
+      "id": "POL-021-S1",
+      "header": "State-Specific Consumer Protections",
+      "content": "Our return and refund policies are designed to meet or exceed the consumer protection requirements in all fifty US states and applicable territories. Where state law provides consumers with additional rights beyond our stated policy, we honor those rights. The following are notable state-specific requirements that may affect your experience.\n\nCalifornia: Under the California Consumer Legal Remedies Act (CLRA) and California's Automatic Renewal Law, California residents have specific rights regarding subscription services and automatic renewal. We comply fully with California's mandatory disclosures, cancellation rights, and refund obligations for automatically renewing subscriptions. California residents who are dissatisfied with our services may also contact the California Department of Consumer Affairs.\n\nNew York: New York retail law requires that return policies be clearly posted at the point of sale. Our online return policy satisfies this requirement through prominent placement at checkout. New York residents are entitled to a full cash refund for defective merchandise within thirty days of purchase without requiring store credit as an alternative.\n\nTexas, Florida, and other major states: We comply with all applicable state consumer protection statutes in our operating jurisdictions. Our policies are reviewed annually by legal counsel to ensure ongoing compliance. Contact our legal compliance team for state-specific policy inquiries.\n\nMilitary Personnel: Under the Servicemembers Civil Relief Act (SCRA), active duty military personnel may have special rights with respect to contracts and subscriptions. We accommodate SCRA requests and encourage active duty military members to contact support to ensure their accounts are handled in compliance with SCRA provisions.\n\nAlaska and Hawaii: Customers in Alaska and Hawaii are served by our platform on the same terms as contiguous US customers, except where carrier surcharges apply to shipping costs. Return shipping from Alaska and Hawaii may incur higher costs, and prepaid labels for these states will reflect carrier-specific rates rather than standard contiguous-US label costs."
+    },
+    {
+      "id": "POL-021-S2",
+      "header": "Tax Policy and Compliance",
+      "content": "Sales tax is collected on taxable goods and services in accordance with the Supreme Court's Wayfair decision and applicable state nexus regulations. The tax rate applied to each order is based on the delivery address's state, county, and city tax rates as of the date of the transaction. Tax rates change periodically and are updated in our system as changes take effect.\n\nCustomers claiming tax-exempt status (such as registered nonprofits, government entities, or resellers) must provide a valid exemption certificate or reseller permit before tax exemption can be applied. Certificates should be uploaded through the Tax Exemption section of the account settings. Exemption certificates are reviewed and approved within two (2) business days. Taxes collected before an exemption certificate was on file are not retroactively refunded; the exemption applies to future orders once the certificate is approved.\n\nTax receipts for all purchases are available in the order history and can be downloaded as PDF documents for expense reimbursement, business accounting, or tax filing purposes. Annual purchase summaries are available for download in January of the following year and include a total of all taxes paid in the preceding calendar year.\n\nFor customers in states with no sales tax (currently Alaska, Delaware, Montana, New Hampshire, and Oregon), no sales tax will be collected on orders delivered to those states, subject to any changes in state tax law. We maintain a team dedicated to tax compliance and respond promptly to any changes in applicable law."
+    }
+  ]
+}

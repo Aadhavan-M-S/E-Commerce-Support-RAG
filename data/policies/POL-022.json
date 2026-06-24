@@ -1,0 +1,15 @@
+{
+  "id": "POL-022",
+  "title": "Regional Policy - Canada",
+  "category": "regional",
+  "version": "2.4",
+  "effective_date": "2024-01-01",
+  "last_updated": "2024-09-01",
+  "sections": [
+    {
+      "id": "POL-022-S1",
+      "header": "Canadian Consumer Rights and Provincial Regulations",
+      "content": "Customers in Canada are served under our Canadian platform operations, which comply with the Competition Act, the Consumer Protection Acts of all Canadian provinces and territories, and applicable federal consumer protection regulations. Return and refund rights in Canada are broadly consistent with our standard global policy, with the following provincial and regulatory considerations.\n\nQuebec: Québec's Consumer Protection Act provides consumers with some of the strongest consumer rights in Canada. Québec residents have the right to receive all contract terms and communications in French. Our platform provides full French-language support for all Quebec customers, including French-language customer service, French product descriptions, and French-language legal disclosures. Any terms that differ in the French version shall be resolved in favor of the consumer as required by Quebec law.\n\nBritish Columbia: British Columbia's Business Practices and Consumer Protection Act imposes specific requirements for online sales contracts. BC residents have additional cooling-off rights for direct sales and time-share contracts. Our subscription and recurring order cancellation policy for BC residents follows the provincial statutory requirements, which may provide greater cancellation rights than our standard policy.\n\nGST/HST/PST Refunds: When a refund is issued, the applicable goods and services tax (GST), harmonized sales tax (HST), or provincial sales tax (PST) that was collected with the original purchase is also refunded in full. Tax refunds are processed automatically alongside the product refund and do not need to be requested separately. The total refund shown in the refund confirmation email will include the tax components itemized separately.\n\nCustoms and Import: Products ordered from our US-based catalog and shipped to Canada are subject to the Canada Border Services Agency's import regulations and duties. De minimis thresholds, currently CAD $20 for postal imports and CAD $150 for courier imports, determine whether duties apply. We clearly communicate estimated import costs at checkout and offer DDP (Delivered Duty Paid) shipping for most standard goods to eliminate surprise charges upon delivery."
+    }
+  ]
+}

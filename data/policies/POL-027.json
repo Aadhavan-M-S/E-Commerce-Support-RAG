@@ -1,0 +1,15 @@
+{
+  "id": "POL-027",
+  "title": "Customer Dispute Resolution Policy",
+  "category": "compliance",
+  "version": "2.0",
+  "effective_date": "2024-02-01",
+  "last_updated": "2024-08-01",
+  "sections": [
+    {
+      "id": "POL-027-S1",
+      "header": "Formal Dispute Process and Escalation Path",
+      "content": "We are committed to resolving customer disputes fairly, promptly, and in good faith. Our dispute resolution process is designed to provide multiple escalation options for customers who are not satisfied with the initial resolution of their complaint.\n\nLevel 1 - Standard Support: Most issues are resolved at the first level of customer support. Customers should begin by submitting a support request through the platform portal, live chat, or phone. Our frontline team is empowered to resolve a wide range of issues including standard returns, shipping problems, billing inquiries, and order adjustments. Response times for Level 1 support are typically within one (1) business day for email and portal submissions, and immediate for live chat and phone channels.\n\nLevel 2 - Senior Support Escalation: If the Level 1 response does not resolve the issue to the customer's satisfaction, the customer may request escalation to a senior support specialist. Escalation requests should reference the original case number and briefly explain why the initial resolution was inadequate. Senior support specialists have additional authority to approve exceptions to standard policies and to issue goodwill credits or enhanced remedies. Response time for Level 2 cases is one to three business days.\n\nLevel 3 - Executive Customer Relations: For unresolved issues that have escalated through Level 2 without a satisfactory outcome, customers may submit a formal complaint to our Executive Customer Relations team by writing to the address provided on our Contact Us page or by emailing our designated escalations address. Executive Relations reviews are conducted by senior staff with full authority over remedies. Each formal complaint receives a personal response within five (5) business days.\n\nExternal Dispute Resolution: Customers who remain unsatisfied after exhausting our internal process may pursue external dispute resolution options. In the United States, relevant agencies include the Federal Trade Commission, the Consumer Financial Protection Bureau (for payment disputes), and state Attorney General consumer protection offices. In the EU, customers may use the EU Online Dispute Resolution platform (ec.europa.eu/consumers/odr). In the UK, the Alternative Dispute Resolution (ADR) scheme provides mediation services.\n\nArbitration: For disputes exceeding a threshold of $500, our Terms of Service include a binding arbitration clause that governs the method of dispute resolution. Customers should review the Terms of Service for the specific arbitration terms, including the applicable arbitration body and rules. Class action waivers are included in our Terms of Service to the extent permitted by applicable law."
+    }
+  ]
+}

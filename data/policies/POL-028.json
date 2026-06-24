@@ -1,0 +1,15 @@
+{
+  "id": "POL-028",
+  "title": "Special, Custom, and Made-to-Order Products Policy",
+  "category": "returns_refunds",
+  "version": "2.3",
+  "effective_date": "2024-01-01",
+  "last_updated": "2024-08-15",
+  "sections": [
+    {
+      "id": "POL-028-S1",
+      "header": "Non-Cancellable and Non-Returnable Custom Items",
+      "content": "Custom, personalized, and made-to-order products are produced specifically to the customer's specifications and cannot be resold or repurposed by us if returned. For this reason, all custom and made-to-order items are non-cancellable once production has begun and non-returnable unless the item arrives in a condition materially different from what was approved or contains a defect in the custom work performed.\n\nCustom items include: personalized engravings and monograms; custom-print apparel, bags, and accessories; bespoke furniture built to customer-specified dimensions; custom window treatments, blinds, and drapes; made-to-measure clothing and alterations; custom-order art prints and framing; and specially configured technology products (such as custom-built computers with non-standard configurations).\n\nBefore a custom order is confirmed, customers will be presented with a digital proof or detailed specification sheet for approval. The customer must explicitly approve the proof before production begins. Once approved, the specifications are locked and cannot be modified without starting a new order. Production defects that deviate from the approved proof (such as a misspelling of an approved text, wrong color, or wrong size) are entirely covered under our quality guarantee and will result in a free replacement at no charge to the customer.\n\nCustom item delivery times are longer than standard products and are communicated in the product listing and order confirmation. If production is delayed beyond the communicated delivery date by more than ten (10) business days, the customer may cancel for a full refund. This exception acknowledges that extended delays beyond the quoted timeframe can materially impact the customer's intended use of the custom item.\n\nQuality claims for custom items must be submitted with clear photographic documentation showing how the delivered item deviates from the approved proof. Claims must be submitted within fourteen (14) days of delivery. After this window, the custom item is considered accepted. Where a quality issue is confirmed, we will produce and ship a corrected replacement at no charge and dispose of the defective item without requiring its return in most cases."
+    }
+  ]
+}
